@@ -1,0 +1,5 @@
+Model,Accuracy,F1,ROC-AUC
+Baseline (always 1),0.5512,0.7107,0.5
+Logistic Regression,0.6569,0.7002,0.7094
+Random Forest,0.6987,0.7399,0.7663
+XGBoost,0.709,0.7423,0.7714

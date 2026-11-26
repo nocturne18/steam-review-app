@@ -1,0 +1,55 @@
+,mean_abs_shap
+release_year,0.37185353
+price,0.24322523
+publisher_game_count,0.18214725
+tag_2D,0.14571838
+tag_Cute,0.14493006
+tag_Pixel Graphics,0.11481293
+achievements,0.1118826
+mac,0.1080954
+tag_Puzzle,0.10784943
+tag_Great Soundtrack,0.101889156
+genre_Action,0.09899995
+tag_Funny,0.09872845
+genre_Simulation,0.097772494
+genre_Strategy,0.095296815
+genre_RPG,0.08818258
+dlc_count,0.07827038
+tag_Story Rich,0.076303
+linux,0.06611249
+genre_Massively Multiplayer,0.061017163
+tag_Retro,0.058883093
+tag_Anime,0.054863613
+tag_Singleplayer,0.053625084
+tag_Multiplayer,0.05115019
+tag_Colorful,0.04805098
+tag_Open World,0.04709768
+genre_Adventure,0.045079805
+genre_Casual,0.038135946
+genre_Early Access,0.030341092
+genre_Indie,0.028620314
+tag_Exploration,0.025994116
+tag_Atmospheric,0.020301942
+tag_Horror,0.019541249
+tag_First-Person,0.017042788
+tag_3D,0.016976673
+tag_Shooter,0.014226958
+tag_Female Protagonist,0.011287271
+tag_Fantasy,0.010396802
+genre_Free To Play,0.010112214
+tag_Sci-fi,0.010108037
+required_age,0.0077596507
+genre_Racing,0.006023813
+genre_Sports,0.0055612125
+genre_Gore,0.0030763082
+genre_Utilities,0.0030107594
+genre_Design & Illustration,0.0017740256
+genre_Animation & Modeling,0.0012658577
+genre_Other,0.0011469303
+genre_Game Development,0.0009762015
+genre_Video Production,0.0007974664
+genre_Violent,0.00076354796
+genre_Audio Production,0.0006545917
+genre_Software Training,0.00032650094
+genre_Education,8.7554676e-05
+is_free,0.0

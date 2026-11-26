@@ -1,0 +1,47 @@
+{
+  "n_games_raw": 150466,
+  "n_games": 30647,
+  "overall_share": 0.5512121904264692,
+  "n_train": 24517,
+  "n_test": 6130,
+  "best_model": "XGBoost",
+  "best_params": {
+    "Logistic Regression": {
+      "C": 0.1
+    },
+    "Random Forest": {
+      "max_depth": 20,
+      "min_samples_leaf": 1
+    },
+    "XGBoost": {
+      "learning_rate": 0.05,
+      "max_depth": 7,
+      "subsample": 0.8
+    }
+  },
+  "cv_auc": {
+    "Logistic Regression": 0.7124158076218391,
+    "Random Forest": 0.7605053556221224,
+    "XGBoost": 0.7643638638761102
+  },
+  "confusion": {
+    "Logistic Regression": {
+      "tn": 1571,
+      "fp": 1180,
+      "fn": 923,
+      "tp": 2456
+    },
+    "Random Forest": {
+      "tn": 1656,
+      "fp": 1095,
+      "fn": 752,
+      "tp": 2627
+    },
+    "XGBoost": {
+      "tn": 1776,
+      "fp": 975,
+      "fn": 809,
+      "tp": 2570
+    }
+  }
+}

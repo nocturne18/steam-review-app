@@ -1,0 +1,16 @@
+,LR rank,RF rank,XGB rank,SHAP rank,Direction,Models in top 10,Average rank
+tag_Cute,3,7,1,5,+,4,4.0
+release_year,1,2,11,1,+,3,3.8
+tag_2D,11,6,2,4,+,3,5.8
+tag_Pixel Graphics,4,14,5,6,+,3,7.2
+mac,8,18,9,8,+,3,10.8
+tag_Great Soundtrack,6,23,4,10,+,3,10.8
+tag_Puzzle,10,19,7,9,+,3,11.2
+tag_Story Rich,9,10,10,17,+,3,11.5
+price,13,1,20,2,+,2,9.0
+tag_Funny,5,20,6,12,+,2,10.8
+publisher_game_count,16,4,24,3,−,2,11.8
+achievements,21,3,28,7,−,2,14.8
+genre_Massively Multiplayer,2,36,3,19,−,2,15.0
+genre_Action,7,11,23,11,−,1,13.0
+tag_Singleplayer,15,8,22,22,+,1,16.8
